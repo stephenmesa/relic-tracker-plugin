@@ -70,8 +70,8 @@ export function ensureStyle(overlayId) {
   border-bottom: 1px solid rgba(255, 224, 138, 0.70);
 }
 #${overlayId}.ef-relic-tracker-collapsed {
-  min-width: 150px;
-  width: 150px;
+  min-width: 170px;
+  width: 170px;
   min-height: 0;
   height: 38px;
   overflow: hidden;
