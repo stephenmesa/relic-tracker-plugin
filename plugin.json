@@ -1,0 +1,7 @@
+{
+  "id": "relic-tracker",
+  "name": "Relic Tracker",
+  "enabled": true,
+  "entry": "plugin.js",
+  "handleKey": "__EF_RELIC_TRACKER_HANDLE__"
+}
